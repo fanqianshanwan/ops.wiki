@@ -1,4 +1,4 @@
-This is [an example](http://example.com/ "Title") inline link.
+This is [an example](#dsfsdfsd) reference-style link.
 
 
 
@@ -7,5 +7,5 @@ This is [an example](http://example.com/ "Title") inline link.
 
 
 
-
-[This link](http://example.net/) has no title attribute.
+# dsfsdfsd
+[id]: http://example.com/  "Optional Title Here"
